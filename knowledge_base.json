@@ -1,0 +1,43 @@
+
+{
+  "tomato_early_blight": {
+    "keywords": ["tomato early blight", "early blight", "brown spots", "tomato disease"],
+    "answer": "Tomato Early Blight mein patton par brown spots aur concentric rings dikh sakte hain. Infected leaves ko remove karein, plants ke beech proper spacing rakhein aur leaves ko lambe samay tak geela na rehne dein."
+  },
+  "tomato_late_blight": {
+    "keywords": ["tomato late blight", "late blight"],
+    "answer": "Late Blight mein patton par dark, water-soaked patches dikh sakte hain. Infected plants ko isolate karein, foliage ko geela rakhne se bachein aur local agricultural expert se suitable management guidance lein."
+  },
+  "potato_early_blight": {
+    "keywords": ["potato early blight", "potato brown spots"],
+    "answer": "Potato Early Blight mein older leaves par brown concentric spots aa sakte hain. Infected foliage ko manage karein, crop hygiene maintain karein aur balanced crop care follow karein."
+  },
+  "potato_late_blight": {
+    "keywords": ["potato late blight", "potato blight"],
+    "answer": "Potato Late Blight ek serious disease hai. Dark leaf lesions aur suitable humid conditions mein rapid spread ho sakta hai. Infected plants ko identify karein aur local agricultural expert se turant guidance lein."
+  },
+  "corn_common_rust": {
+    "keywords": ["corn rust", "common rust", "maize rust"],
+    "answer": "Corn Common Rust mein leaves par reddish-brown pustules dikhte hain. Crop ko regularly inspect karein aur disease management ke liye locally recommended practices follow karein."
+  },
+  "yellow_leaves": {
+    "keywords": ["yellow leaves", "yellowing leaves", "leaves turning yellow", "patte peele", "peele patte"],
+    "answer": "Patton ka peela hona nutrient deficiency, watering problems, root stress ya disease ke karan ho sakta hai. Soil moisture aur drainage check karein. Sirf yellow leaves ke basis par exact cause confirm nahi kiya ja sakta."
+  },
+  "watering": {
+    "keywords": ["watering", "water plant", "paani", "irrigation", "how much water"],
+    "answer": "Plants ko zaroorat ke according water dein. Soil moisture check karein, waterlogging se bachein aur crop stage, soil type aur weather ke according irrigation adjust karein."
+  },
+  "soil_health": {
+    "keywords": ["soil health", "soil quality", "mitti", "soil testing"],
+    "answer": "Soil health improve karne ke liye soil testing karwayein, organic matter maintain karein aur proper drainage rakhein. Fertilizer selection soil test results ke basis par karein."
+  },
+  "fertilizer": {
+    "keywords": ["fertilizer", "fertiliser", "khad", "nutrients", "nitrogen", "npk"],
+    "answer": "Fertilizer ki requirement crop, soil test, crop stage aur nutrient deficiency par depend karti hai. Soil testing ke bina exact dosage recommend nahi ki ja sakti."
+  },
+  "crop_care": {
+    "keywords": ["crop care", "plant care", "fasal ki dekhbhal", "plant maintenance"],
+    "answer": "Healthy crop ke liye regular inspection, suitable irrigation, weed management, balanced nutrition aur proper spacing maintain karein."
+  }
+}

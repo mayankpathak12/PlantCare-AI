@@ -1,0 +1,22 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# SQLite database
+plantcare.db
+*.sqlite
+*.sqlite3
+
+# Dataset folders
+dataset_clean/
+dataset/
+
